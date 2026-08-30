@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brefcomp"
+version = "0.1.0"
+description = "Scatter plot batting bWAR vs pitching bWAR for MLB team-seasons from Baseball Reference."
+requires-python = ">=3.10"
+dependencies = [
+    "pybaseball>=2.2",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "beautifulsoup4>=4.12",
+    "requests>=2.31",
+    "pillow>=10.0",
+    "lxml>=4.9",
+]
+
+[project.scripts]
+brefcomp = "brefcomp.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["brefcomp*"]
